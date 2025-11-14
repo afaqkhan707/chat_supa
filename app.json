@@ -8,6 +8,10 @@
     "scheme": "exposupabase",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "extra": {
+      "supabaseUrl": "https://rokfrscsqryvqflrdxqc.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJva2Zyc2NxcXJ5dnFmbHJkeVFjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzE1NjM5NzEsImV4cCI6MjA0NzEzOTk3MX0.nM-RlB-V6lE9CnU6N4v2GgQfFk-lG-85Z-ZB5bC4EwU"
+    },
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +23,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.irfo.expo_supabase"
     },
     "web": {
       "output": "static",
